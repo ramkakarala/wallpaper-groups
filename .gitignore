@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+# Wikimedia Commons photos: check each file's licence before publishing
+images/real/
