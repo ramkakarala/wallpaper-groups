@@ -51,3 +51,9 @@ symmetrised as given, with a warning if they have extra symmetry.
   repository. `tune` was used to set
   thresholds. Check each file's Commons page for its licence before redistributing.
   Some labels depend on colour, so they are not always the colour-blind answer.
+
+## Licence
+
+[CC0 1.0](LICENSE): code and generated images are dedicated to the public domain, so use
+them for anything, without credit. This does not cover the Wikimedia Commons photos in
+`images/real`, which keep their own licences.
